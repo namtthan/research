@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-28",
+  "stories": [
+    {
+      "title": "Engineered signaling centers initiate human trunk-like morphogenesis",
+      "takeaway": "Spatially restricted developmental signals can initiate organized tissue formation.",
+      "what_happened": "Stem-cell-derived cysts exposed to localized WNT and BMP cues formed elongated structures with neural and mesodermal domains.",
+      "why_it_matters": "Offers a controllable human developmental model.",
+      "caveat": "Trunk-like structures are not complete embryos.",
+      "tags": [
+        "Stem cells",
+        "Morphogenesis"
+      ],
+      "sources": [
+        {
+          "label": "Nature, Nov 25",
+          "url": "https://www.nature.com/articles/s41586-026-11326-5"
+        }
+      ]
+    },
+    {
+      "title": "Microbiome composition modifies genetic regulation in colonoids",
+      "takeaway": "Host genotype can influence epithelial responses to microbial communities.",
+      "what_happened": "A preprint reports allele-specific transcriptional effects in human colonoid monolayers co-cultured with urban and rural microbiomes.",
+      "why_it_matters": "Provides a framework for investigating host genetics and microbial exposures together.",
+      "caveat": "Preprint; clinical implications remain untested.",
+      "tags": [
+        "Microbiome",
+        "Organoids",
+        "Preprint"
+      ],
+      "sources": [
+        {
+          "label": "PubMed preprint record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43060076/"
+        }
+      ]
+    },
+    {
+      "title": "Real-time oxygen consumption monitoring in gut chips",
+      "takeaway": "Suspended sensors enable functional metabolic measurements in small culture volumes.",
+      "what_happened": "Researchers monitored changes in oxygen consumption in Caco-2 and colon organoid microfluidic cultures after chemical perturbation.",
+      "why_it_matters": "Supports functional characterization of engineered intestinal models.",
+      "caveat": "Results depend on the tested platform and measurement conditions.",
+      "tags": [
+        "Gut-on-chip",
+        "Sensors",
+        "Metabolism"
+      ],
+      "sources": [
+        {
+          "label": "Biotechnology Journal, Nov 4",
+          "url": "https://doi.org/10.1002/biot.70333"
+        }
+      ]
+    },
+    {
+      "title": "Parallel organoid electrophysiology under uniform perfusion",
+      "takeaway": "Shared fluid delivery can support independent functional measurements.",
+      "what_happened": "A three-well millifluidic device combines stretchable electrode arrays with a common inlet; fluidic validation and midbrain organoid recordings demonstrate feasibility.",
+      "why_it_matters": "Relevant to standardization of parallel tissue assays.",
+      "caveat": "October publication selected for technical relevance; scalability beyond three wells remains to be demonstrated.",
+      "tags": [
+        "Perfusion",
+        "Microfluidics",
+        "Electrophysiology"
+      ],
+      "sources": [
+        {
+          "label": "Lab on a Chip, October issue",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42765769/"
+        }
+      ]
+    },
+    {
+      "title": "Shelf-stable human extracellular matrix wafers for tissue models",
+      "takeaway": "Prefabricated substrates can simplify biomaterial handling.",
+      "what_happened": "Freeze-dried cartilage- and bone-derived granular hydrogels retained measured material properties after three months of room-temperature storage and supported stromal cell culture.",
+      "why_it_matters": "May reduce preparation burden in microphysiological workflows.",
+      "caveat": "Chip integration is proof of concept; tissue-specific validation is needed.",
+      "tags": [
+        "Biomaterials",
+        "Microphysiological systems"
+      ],
+      "sources": [
+        {
+          "label": "Advanced Healthcare Materials, Nov 7",
+          "url": "https://doi.org/10.1002/adhm.71916"
+        }
+      ]
+    }
+  ]
+}
