@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-29",
+  "stories": [
+    {
+      "title": "Foldable bioelectronics combine neural recording and cytokine sensing in organoids",
+      "takeaway": "Temperature-responsive substrates can improve contact with curved tissue models.",
+      "what_happened": "A shape-memory polymer interface combined neural activity recordings with electrochemical inflammatory-marker measurements in human spinal cord organoids.",
+      "why_it_matters": "Integrated functional and biochemical sensing could improve characterization of engineered tissues.",
+      "caveat": "Published online in June and in the November issue; broader tissue compatibility and long-term performance require validation.",
+      "tags": [
+        "Organoids",
+        "Bioelectronics",
+        "Sensors"
+      ],
+      "sources": [
+        {
+          "label": "Biosensors and Bioelectronics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42361605/"
+        }
+      ]
+    },
+    {
+      "title": "Synbiotic microspheres target intestinal and vascular inflammation",
+      "takeaway": "Combining microbial and metabolic interventions may address disease processes across organs.",
+      "what_happened": "Researchers tested enzyme-responsive particles carrying probiotics, a prebiotic and a metabolic inhibitor in experimental vascular disease models.",
+      "why_it_matters": "The approach illustrates how targeted intestinal delivery could influence systemic inflammatory disorders.",
+      "caveat": "Human therapeutic efficacy is not established; published November 4.",
+      "tags": [
+        "Microbiome",
+        "Biomaterials",
+        "Vascular disease"
+      ],
+      "sources": [
+        {
+          "label": "Science Advances",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42981406/"
+        }
+      ]
+    }
+  ]
+}
