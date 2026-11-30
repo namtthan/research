@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-30",
+  "stories": [
+    {
+      "title": "Inverted intestinal monolayers improve access for epithelial–immune studies",
+      "takeaway": "An organoid-derived insert model makes both sides of the intestinal epithelial barrier accessible for controlled experiments.",
+      "what_happened": "Blum and colleagues describe seeding human intestinal organoid-derived cells onto an inverted permeable support to form a polarized epithelial monolayer. The protocol supports compartment-specific stimulation and immune-cell co-culture.",
+      "why_it_matters": "Accessible apical and basolateral compartments offer a practical approach for studying intestinal barrier function and epithelial–immune communication.",
+      "caveat": "Published October 27, 2026; this is a methods paper. The monolayer does not reproduce the complete three-dimensional intestinal tissue environment, and broader disease-model performance requires validation.",
+      "tags": [
+        "Organoids",
+        "Intestinal barrier",
+        "Immune interactions",
+        "Methods"
+      ],
+      "sources": [
+        {
+          "label": "JoVE — protocol (October 27, 2026)",
+          "url": "https://www.jove.com/t/73739/an-inverted-organoid-derived-intestinal-epithelial-monolayer-model"
+        },
+        {
+          "label": "PubMed — DOI 10.3791/73739",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42949237/"
+        }
+      ]
+    },
+    {
+      "title": "GI toxicity review connects injury mechanisms with preclinical model selection",
+      "takeaway": "Model choice and assay endpoints should match the intestinal toxicity mechanism being investigated.",
+      "what_happened": "Borka and colleagues review drug-induced gastrointestinal injury, emphasizing chemotherapy and NSAIDs, and compare conventional epithelial cultures, intestinal organoids and organ-on-chip platforms. They connect epithelial damage, inflammation and microbiome disruption with relevant model capabilities and readouts.",
+      "why_it_matters": "The review provides a public framework for choosing human-relevant intestinal models and complementary barrier, viability and inflammatory measurements for drug-safety research.",
+      "caveat": "Published November 5, 2026; this is a review, not a new validation study. Greater model complexity alone does not establish clinical predictive accuracy; reproducibility, throughput and device-related drug loss remain limitations.",
+      "tags": [
+        "Organ-on-chip",
+        "Organoids",
+        "Drug safety",
+        "Intestinal barrier",
+        "Review"
+      ],
+      "sources": [
+        {
+          "label": "Frontiers in Bioengineering and Biotechnology — review (November 5, 2026)",
+          "url": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1994581/full"
+        },
+        {
+          "label": "PubMed — DOI 10.3389/fbioe.2026.1994581",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43060690/"
+        }
+      ]
+    }
+  ]
+}
