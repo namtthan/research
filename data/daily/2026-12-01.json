@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-01",
+  "stories": [
+    {
+      "title": "Perfused intestinal tissue chip tracks dynamic GLP-1 secretion",
+      "takeaway": "Separately perfused luminal and serosal compartments enable time-resolved measurement of gut hormone release from primary tissue.",
+      "what_happened": "Huang and colleagues machined a PMMA device to perfuse mouse intestinal segments on both sides and tested glucose and taurocholic acid as secretagogues. The device captured changing serosal GLP-1 concentrations over two hours and better preserved tissue morphology and viability than static incubation.",
+      "why_it_matters": "Dynamic hormone measurements could improve experimental studies of intestinal nutrient sensing and candidate metabolic therapies.",
+      "caveat": "The proof of concept used mouse tissue; human translation and longer-term performance remain to be established. Published online June 10, 2026, with a November 1 issue date.",
+      "tags": [
+        "Gut-on-chip",
+        "Microfluidics",
+        "GLP-1",
+        "Metabolic disease"
+      ],
+      "sources": [
+        {
+          "label": "Biosensors and Bioelectronics — original research",
+          "url": "https://doi.org/10.1016/j.bios.2026.118921"
+        },
+        {
+          "label": "PubMed — research record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42284677/"
+        }
+      ]
+    }
+  ]
+}
