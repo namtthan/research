@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-02",
+  "stories": [
+    {
+      "title": "Multiscale pathology workflow benchmarks organ-on-chip tissue architecture",
+      "takeaway": "Combining intact-chip imaging, histology and electron microscopy helps identify tissue features that individual assays can miss.",
+      "what_happened": "Gierke and colleagues developed complementary tissue-processing and imaging workflows for airway and colon microphysiological models and compared their architecture with human reference tissues.",
+      "why_it_matters": "Orthogonal structural characterization can help qualify tissue models for specific applications before deploying them in preclinical studies.",
+      "caveat": "A methods study using particular commercial chip configurations; structural similarity alone does not establish functional or clinical predictive validity.",
+      "tags": [
+        "Organ-on-chip",
+        "Histopathology",
+        "Model validation",
+        "Microscopy"
+      ],
+      "sources": [
+        {
+          "label": "Frontiers in Bioengineering and Biotechnology — December 1, 2026",
+          "url": "https://doi.org/10.3389/fbioe.2026.1941132"
+        }
+      ]
+    }
+  ]
+}
