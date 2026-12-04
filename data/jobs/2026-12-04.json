@@ -10,6 +10,43 @@
     {
       "priority": 1,
       "recommendation": "APPLY",
+      "title": "Validation Fellow",
+      "company": "Arcadia Science",
+      "location": "Emeryville, CA",
+      "work_arrangement": "Onsite",
+      "term": "Three-month fellowship",
+      "salary": {
+        "min_usd": 8000,
+        "max_usd": 12000,
+        "period": "month",
+        "note": "Monthly fellowship stipend; temporary travel and relocation support available."
+      },
+      "posting_status_checked": "2026-12-04",
+      "posting_status": "Employer application form active; reviews are expected monthly.",
+      "posting_links": [
+        {
+          "label": "Official posting",
+          "url": "https://job-boards.greenhouse.io/arcadiascience/jobs/4273753009"
+        }
+      ],
+      "job_description": "Develop and validate cell-based and organism-based assays across a variety of research systems.",
+      "key_must_have_requirements": [
+        "Relevant PhD",
+        "Hands-on cell- or organism-based assay development",
+        "Core cell and molecular biology skills"
+      ],
+      "why_good_match": "A Bay Area option for recent PhDs with assay development and quantitative phenotyping experience.",
+      "gaps_or_risks": [
+        "Short fellowship rather than a permanent scientist role; not specifically an organ-on-chip position."
+      ],
+      "resume_tailoring": [
+        "Use public examples of assay troubleshooting and quantitative characterization."
+      ],
+      "immediate_action_now": "Apply with a résumé and responses to the application questions if a three-month appointment fits."
+    },
+    {
+      "priority": 2,
+      "recommendation": "APPLY",
       "title": "Senior Scientist, Translational Preclinical Models, MPS Automated Cell Culture & Innovation",
       "company": "Novartis",
       "location": "Cambridge, MA",
@@ -46,7 +83,7 @@
       "immediate_action_now": "Apply through Novartis careers if Cambridge is feasible."
     },
     {
-      "priority": 2,
+      "priority": 3,
       "recommendation": "APPLY",
       "title": "Research Scientist, Organ-on-Chip & Microfluidic Systems",
       "company": "SynVivo",
@@ -78,7 +115,38 @@
       "immediate_action_now": "If Huntsville is feasible, send a résumé using the email on the careers page and ask about the compensation range."
     },
     {
-      "priority": 3,
+      "priority": 4,
+      "recommendation": "APPLY",
+      "title": "Ph.D. Laboratory Scientist I / II",
+      "company": "Hesperos",
+      "location": "Orlando, FL",
+      "work_arrangement": "Lab-based",
+      "term": "Not specified",
+      "salary": null,
+      "posting_status_checked": "2026-12-04",
+      "posting_status": "Official employer posting with application instructions; vacancy subject to employer confirmation.",
+      "posting_links": [
+        {
+          "label": "Official posting",
+          "url": "https://hesperosinc.com/careers/"
+        }
+      ],
+      "job_description": "Design studies, collect and interpret data, and report findings for a human tissue-model company.",
+      "key_must_have_requirements": [
+        "PhD-level training",
+        "Experience designing experiments, collecting and analyzing data, and reporting findings"
+      ],
+      "why_good_match": "The employer explicitly values organ-on-chip, organoid and microphysiological-system experience.",
+      "gaps_or_risks": [
+        "Outside the Bay Area; posting does not distinguish level-specific requirements or list compensation."
+      ],
+      "resume_tailoring": [
+        "Highlight public examples covering study design, model validation and data analysis."
+      ],
+      "immediate_action_now": "Use the shared scientist application link; ask which level is appropriate."
+    },
+    {
+      "priority": 5,
       "recommendation": "STRETCH",
       "title": "Scientist II / Senior Scientist I, Complex Human Systems",
       "company": "Gordian Biotechnology",
