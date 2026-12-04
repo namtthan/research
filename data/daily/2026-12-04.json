@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-04",
+  "stories": [
+    {
+      "title": "Exosome therapy research links microbial and metabolic profiles to colonic inflammation repair",
+      "takeaway": "A new study examines how microbial communities and metabolites relate to repair following mesenchymal stem cell-derived exosome treatment.",
+      "what_happened": "Liu and colleagues reported a peer-reviewed study integrating microbiome and metabolomic analysis of colonic inflammation repair in Scientific Reports on December 3.",
+      "why_it_matters": "Combining microbial and metabolic measurements may help evaluate candidate cell-free therapies for intestinal inflammation.",
+      "caveat": "Associations do not establish microbial causality or clinical efficacy; the publisher has released an early accepted version.",
+      "tags": [
+        "IBD",
+        "Exosomes",
+        "Microbiome",
+        "Metabolomics"
+      ],
+      "sources": [
+        {
+          "label": "Scientific Reports, December 3, 2026",
+          "url": "https://www.nature.com/articles/s41598-026-83185-z"
+        }
+      ]
+    }
+  ]
+}
