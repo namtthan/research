@@ -44,41 +44,6 @@
     },
     {
       "priority": 2,
-      "recommendation": "APPLY",
-      "title": "Postdoctoral Scholar, Organ-on-Chip Models of Cancer Metastasis",
-      "company": "Stanford University, Jon Park Lab",
-      "location": "Stanford, CA",
-      "work_arrangement": "Lab-based",
-      "term": "2–3 years",
-      "salary": {
-        "min_usd": 79056,
-        "max_usd": null,
-        "period": "year",
-        "note": "Advertised FY27 university minimum."
-      },
-      "posting_status_checked": "2026-12-04",
-      "posting_status": "Official employer listing accessible; current vacancy is subject to employer confirmation.",
-      "posting_links": [
-        {
-          "label": "Official posting",
-          "url": "https://postdocs.stanford.edu/prospective/opportunities/open-postdoctoral-position-faculty-mentor-jon-park"
-        }
-      ],
-      "job_description": "Use 3D cultures and organ-on-chip models to investigate tumor interactions with their surrounding tissue and metastasis.",
-      "key_must_have_requirements": [
-        "PhD or MD/PhD in biomedical engineering, bioengineering, cancer biology or a related field"
-      ],
-      "why_good_match": "Organ-on-chip and 3D tissue engineering transfer directly to the model-building work.",
-      "gaps_or_risks": [
-        "Cancer metastasis and tumor-microenvironment training are highly desirable."
-      ],
-      "resume_tailoring": [
-        "Use public engineering work to explain how to validate a new disease model."
-      ],
-      "immediate_action_now": "Prepare a CV, cover letter and three reference contacts; use the application email on Stanford’s listing."
-    },
-    {
-      "priority": 3,
       "recommendation": "STRETCH",
       "title": "Postdoctoral Scholar, Micro/Nanofabrication and Electrical Microsystems for Biological Tissue Processing",
       "company": "Stanford University, Sindy Tang Lab",
@@ -113,6 +78,42 @@
         "Choose one publicly documented device and describe personal design, fabrication and validation contributions."
       ],
       "immediate_action_now": "Prepare the CV, a one-page device description and a brief research statement for the rolling review."
+    },
+    {
+      "priority": 3,
+      "recommendation": "APPLY",
+      "title": "Postdoctoral Research Fellow, Biochemistry & Molecular Biology",
+      "company": "Mayo Clinic",
+      "location": "Rochester, MN",
+      "work_arrangement": "Lab-based",
+      "term": "Full-time fellowship; duration not specified",
+      "salary": {
+        "min_usd": 67282.95,
+        "max_usd": 78711.15,
+        "period": "year",
+        "note": "Posted base range, rounded to cents."
+      },
+      "posting_status_checked": "2026-12-04",
+      "posting_status": "Official employer posting with application instructions; vacancy subject to employer confirmation.",
+      "posting_links": [
+        {
+          "label": "Official posting",
+          "url": "https://jobs.mayoclinic.org/job/rochester/postdoctoral-research-fellow-biochemistry-and-molecular-biology/33647/101608750256"
+        }
+      ],
+      "job_description": "Develop brain organoids and microfluidic tissue models for translational studies in neuroscience and cancer.",
+      "key_must_have_requirements": [
+        "Relevant PhD, MD or equivalent doctoral degree",
+        "No more than one previous postdoctoral fellowship"
+      ],
+      "why_good_match": "Microfluidic tissue culture is an explicit fit; the role would extend that skill to neural and tumor models.",
+      "gaps_or_risks": [
+        "Directed neural differentiation and neurobiology are useful complementary skills."
+      ],
+      "resume_tailoring": [
+        "Describe publicly documented chip fabrication, tissue culture and quantitative model characterization."
+      ],
+      "immediate_action_now": "Apply through Mayo Clinic Careers if a move to Rochester and a neural-model focus are appealing."
     }
   ]
 }
