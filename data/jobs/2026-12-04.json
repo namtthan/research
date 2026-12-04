@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-04",
+  "type": "industry_job_shortlist",
+  "title": "Industry Role Shortlist",
+  "scope": {
+    "geography": "Bay Area prioritized; selected U.S. alternatives included when the technical overlap is strong.",
+    "selection_rule": "Employer postings checked on December 4. Recommendations reflect technical fit and published eligibility requirements."
+  },
+  "jobs": [
+    {
+      "priority": 1,
+      "recommendation": "APPLY",
+      "title": "Senior Scientist, Translational Preclinical Models, MPS Automated Cell Culture & Innovation",
+      "company": "Novartis",
+      "location": "Cambridge, MA",
+      "work_arrangement": "Onsite; no employer relocation support",
+      "term": "Regular full-time",
+      "salary": {
+        "min_usd": 93800,
+        "max_usd": 174200,
+        "period": "year",
+        "note": "Senior Scientist I; the posted Senior Scientist II range is $98,700–$183,300."
+      },
+      "posting_status_checked": "2026-12-04",
+      "posting_status": "Official employer listing accessible; current vacancy is subject to employer confirmation.",
+      "posting_links": [
+        {
+          "label": "Official posting",
+          "url": "https://www.novartis.com/careers/career-search/job/details/req-10090251-senior-scientist-translational-preclinical-models-mps-automated-cell-culture-innovation"
+        }
+      ],
+      "job_description": "Develop scalable advanced tissue models by integrating organ-on-chip systems with automated cell culture and imaging.",
+      "key_must_have_requirements": [
+        "Relevant degree and experience; recent PhDs with relevant experience are considered",
+        "Hands-on mammalian cell culture",
+        "Experience developing or troubleshooting automated laboratory workflows"
+      ],
+      "why_good_match": "Strong overlap with perfused tissue models, microphysiological systems and assay reproducibility.",
+      "gaps_or_risks": [
+        "Commercial liquid-handling automation and hands-on iPSC workflows",
+        "Onsite in Cambridge; no relocation support"
+      ],
+      "resume_tailoring": [
+        "Describe a publicly documented tissue model and how its workflow was made reproducible."
+      ],
+      "immediate_action_now": "Apply through Novartis careers if Cambridge is feasible."
+    },
+    {
+      "priority": 2,
+      "recommendation": "APPLY",
+      "title": "Research Scientist, Organ-on-Chip & Microfluidic Systems",
+      "company": "SynVivo",
+      "location": "Huntsville, AL",
+      "work_arrangement": "Lab-based",
+      "term": "Not specified",
+      "salary": null,
+      "posting_status_checked": "2026-12-04",
+      "posting_status": "Official employer listing accessible; current vacancy is subject to employer confirmation.",
+      "posting_links": [
+        {
+          "label": "Official posting",
+          "url": "https://www.synvivobio.com/careers/"
+        }
+      ],
+      "job_description": "Build and troubleshoot microfluidic tissue models, then validate disease-relevant cell assays on the platform.",
+      "key_must_have_requirements": [
+        "Relevant bachelor’s degree or higher",
+        "Hands-on organ-on-chip or comparable microfluidic model experience",
+        "Mammalian or primary cell culture and cell-based assays"
+      ],
+      "why_good_match": "Direct overlap with perfused chips, tissue culture, and experimental troubleshooting.",
+      "gaps_or_risks": [
+        "Outside the Bay Area; salary and appointment term are not posted."
+      ],
+      "resume_tailoring": [
+        "Lead with publicly documented chip design, perfusion, assay validation and inflammation-model experience."
+      ],
+      "immediate_action_now": "If Huntsville is feasible, send a résumé using the email on the careers page and ask about the compensation range."
+    },
+    {
+      "priority": 3,
+      "recommendation": "STRETCH",
+      "title": "Scientist II / Senior Scientist I, Complex Human Systems",
+      "company": "Gordian Biotechnology",
+      "location": "South San Francisco, CA",
+      "work_arrangement": "Lab-based",
+      "term": "Not specified",
+      "salary": {
+        "min_usd": 125000,
+        "max_usd": 190000,
+        "period": "year",
+        "note": "Posted South San Francisco range."
+      },
+      "posting_status_checked": "2026-12-04",
+      "posting_status": "Official employer listing accessible; current vacancy is subject to employer confirmation.",
+      "posting_links": [
+        {
+          "label": "Official posting",
+          "url": "https://ats.rippling.com/gordian-biotechnology/jobs/c4a34d96-e106-4fcf-ab08-2b3b307b14d0"
+        }
+      ],
+      "job_description": "Build human heart and kidney tissue models for target validation and translational assays.",
+      "key_must_have_requirements": [
+        "Relevant PhD plus postdoctoral training in a related specialty",
+        "2–5 years post-PhD at Scientist II; 4–8 at Senior Scientist I",
+        "Cardiac or renal model experience and hands-on iPSC differentiation"
+      ],
+      "why_good_match": "The role values perfused microphysiological models and quantitative tissue characterization.",
+      "gaps_or_risks": [
+        "Explicit post-PhD experience threshold and cardiorenal specialization."
+      ],
+      "resume_tailoring": [
+        "For a future application, highlight public examples of human tissue model design and validation."
+      ],
+      "immediate_action_now": "Deprioritize unless the company indicates flexibility on experience and tissue specialty."
+    }
+  ]
+}
