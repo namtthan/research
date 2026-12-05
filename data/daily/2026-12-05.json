@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-05",
+  "stories": [
+    {
+      "title": "Bacterial CNF1 toxin induces fetal-like reprogramming in intestinal organoids",
+      "takeaway": "A Gut Microbes study links exposure to an E. coli toxin with intestinal stem-cell reprogramming and a serrated colorectal cancer-associated transcriptional signature.",
+      "what_happened": "Letourneur and colleagues investigated cytotoxic necrotizing factor 1 (CNF1) using intestinal organoids; the bibliographic record lists an article date of November 24, 2026.",
+      "why_it_matters": "Organoid models can help distinguish the epithelial effects of individual microbial virulence factors from broader community-level associations.",
+      "caveat": "A cancer-associated gene-expression signature is not evidence that toxin exposure causes cancer in humans.",
+      "tags": [
+        "Intestinal organoids",
+        "Microbial toxins",
+        "E. coli",
+        "Colorectal cancer"
+      ],
+      "sources": [
+        {
+          "label": "Gut Microbes — original research",
+          "url": "https://doi.org/10.1080/19490976.2026.2762578"
+        },
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43079908/"
+        }
+      ]
+    }
+  ]
+}
