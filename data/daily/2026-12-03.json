@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-03",
+  "stories": [
+    {
+      "title": "A 3D-printed mesh extends local delivery in experimental colitis",
+      "takeaway": "Magnetic anchoring prolonged colonic retention of a mesh that releases a small-molecule payload.",
+      "what_happened": "Guo, Huang and colleagues developed an oral mesh carrying 3-hydroxybutyrate. The authors report longer retention with magnetic anchoring and improved tissue repair measures after treatment in a mouse model of colitis.",
+      "why_it_matters": "The work treats residence time and local drug release as separate engineering problems, a useful distinction for intestinal drug delivery.",
+      "caveat": "The evidence is from mice. Reproducing magnetic anchoring and external light control at human tissue depths remains untested.",
+      "tags": [
+        "Ulcerative colitis",
+        "Drug delivery",
+        "3D printing"
+      ],
+      "sources": [
+        {
+          "label": "Advanced Science (December 3, 2026)",
+          "url": "https://doi.org/10.1002/advs.79083"
+        }
+      ]
+    }
+  ]
+}
