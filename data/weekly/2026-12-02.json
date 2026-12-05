@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-02",
+  "stories": [
+    {
+      "title": "A thin-membrane gut chip couples barrier measurements with immune readouts",
+      "authors_source": "Park, Martini, Lee et al.; Small Methods (2026-11-29)",
+      "publication_type": "Peer-reviewed research",
+      "takeaway": "An extracellular-matrix membrane supports mature intestinal epithelium and immune co-culture with continuous barrier monitoring.",
+      "what_happened": "The SEPTUM platform recorded loss of electrical resistance during inflammatory challenge and supported profiling of T-cell polarization in co-culture.",
+      "method": "3D-printed gut chip with an in-device matrix membrane, transepithelial electrical resistance monitoring and primary human immune cells.",
+      "why_it_matters": "Combining longitudinal barrier data with immune phenotyping can distinguish epithelial injury from downstream immune responses in model development.",
+      "read_first": "Start with the barrier time courses and the immune-cell viability and polarization comparisons.",
+      "caveat": "Induced inflammation is a model of selected features of IBD, not a test of whether the chip predicts individual patient responses.",
+      "priority": "#1",
+      "tags": [
+        "Gut-on-chip",
+        "Barrier function",
+        "Immune co-culture"
+      ],
+      "sources": [
+        {
+          "label": "Primary publisher article",
+          "url": "https://doi.org/10.1002/smtd.71241"
+        }
+      ],
+      "is_preprint": false,
+      "has_earlier_preprint": null,
+      "overlap_with_daily": false,
+      "overlap_with_prior_weekly": false
+    },
+    {
+      "title": "Pediatric Crohn’s ileal organoids show distinct metabolic responses to inflammation",
+      "authors_source": "Munasinghe, Geiculescu, Dash et al.; Scientific Reports (2026-11-26)",
+      "publication_type": "Peer-reviewed research",
+      "takeaway": "Patient-derived ileal organoids reveal both disease-associated and cytokine-associated metabolic variation.",
+      "what_happened": "Metabolomic profiles separated Crohn’s-derived and control organoids and shifted with inflammatory cytokine stimulation.",
+      "method": "Targeted LC–MS metabolomics and secreted-protein measurements in ileal organoids from five pediatric Crohn’s donors and five non-IBD controls.",
+      "why_it_matters": "Patient-derived organoids provide a way to study epithelial metabolism apart from systemic inflammation.",
+      "read_first": "Compare baseline with stimulated samples in the metabolomics results before interpreting individual pathways.",
+      "caveat": "Small, pediatric, ileum-specific sample; metabolite levels do not directly establish metabolic flux.",
+      "priority": "#2",
+      "tags": [
+        "Crohn’s disease",
+        "Intestinal organoids",
+        "Metabolomics"
+      ],
+      "sources": [
+        {
+          "label": "Primary publisher article",
+          "url": "https://doi.org/10.1038/s41598-026-77639-7"
+        }
+      ],
+      "is_preprint": false,
+      "has_earlier_preprint": null,
+      "overlap_with_daily": true,
+      "overlap_with_prior_weekly": false
+    },
+    {
+      "title": "Multiscale pathology reveals strengths and gaps in airway and colon chips",
+      "authors_source": "Gierke, Havnar, Reichelt et al.; Frontiers in Bioengineering and Biotechnology (2026-12-01)",
+      "publication_type": "Peer-reviewed research",
+      "takeaway": "Whole-chip imaging, histology and electron microscopy show complementary aspects of model fidelity.",
+      "what_happened": "The study applied the full pathology workflow to an airway chip and selected components to a colon chip, then compared tissue architecture with primary human references.",
+      "method": "Integrated intact-device imaging, histology and ultrastructural analysis, with model-specific workflows.",
+      "why_it_matters": "A tissue reference can reveal mismatches that a single imaging or functional assay would miss.",
+      "read_first": "Start with the chip-to-tissue comparisons and check which workflow components were used for each model.",
+      "caveat": "Structural resemblance does not by itself demonstrate functional or clinical predictivity.",
+      "priority": "#3",
+      "tags": [
+        "Organ-on-chip",
+        "Pathology",
+        "Model validation"
+      ],
+      "sources": [
+        {
+          "label": "Primary publisher article",
+          "url": "https://doi.org/10.3389/fbioe.2026.1941132"
+        }
+      ],
+      "is_preprint": false,
+      "has_earlier_preprint": null,
+      "overlap_with_daily": true,
+      "overlap_with_prior_weekly": false
+    },
+    {
+      "title": "Mucosal nutrient availability varies across the inflamed mouse intestine",
+      "authors_source": "Carreño, Robinson, Jackson et al.; Nature Communications (2026-11-26)",
+      "publication_type": "Peer-reviewed research",
+      "takeaway": "The strongest microbial sialic-acid signal was not at the main site of tissue injury in one colitis model.",
+      "what_happened": "Spatial mapping in mice found that the distribution of a mucus-derived nutrient signal differed from the distribution of host injury.",
+      "method": "Local biosensor readouts and whole-organ imaging across two mouse inflammation models.",
+      "why_it_matters": "Spatial measurements can reveal host–microbiome relationships that a bulk stool sample averages away.",
+      "read_first": "Compare the maps of sensor activity and injury across intestinal regions.",
+      "caveat": "The readout reports local microbial exposure in mouse models; it is not a measurement of human mucosal nutrient concentrations.",
+      "priority": "#4",
+      "tags": [
+        "Gut microbiome",
+        "Mucus",
+        "Spatial profiling"
+      ],
+      "sources": [
+        {
+          "label": "Primary publisher article",
+          "url": "https://doi.org/10.1038/s41467-026-79508-3"
+        }
+      ],
+      "is_preprint": false,
+      "has_earlier_preprint": null,
+      "overlap_with_daily": true,
+      "overlap_with_prior_weekly": false
+    },
+    {
+      "title": "Platelet mitochondrial DNA links inflammatory signaling with barrier loss in vitro",
+      "authors_source": "Yuan, Li, Wang and Mei; Frontiers in Medicine (2026-12-01)",
+      "publication_type": "Peer-reviewed research",
+      "takeaway": "Mitochondrial DNA was elevated in an IBD cohort and impaired barrier function in a cell model.",
+      "what_happened": "The authors found elevated circulating and platelet-associated mitochondrial DNA in IBD. In epithelial monolayers, mitochondrial DNA impaired barrier function, and inhibiting TLR9 reversed that effect.",
+      "method": "Patient blood measurements and mucosal expression analysis paired with epithelial resistance and permeability assays.",
+      "why_it_matters": "This offers a testable link between extracellular inflammatory signals and epithelial barrier function.",
+      "read_first": "Read the patient associations separately from the epithelial barrier and TLR9 inhibition experiments.",
+      "caveat": "The patient observations are associative, and a transformed cell monolayer cannot establish the mechanism in human disease.",
+      "priority": "#5",
+      "tags": [
+        "IBD",
+        "Barrier function",
+        "Innate immunity"
+      ],
+      "sources": [
+        {
+          "label": "Primary publisher article",
+          "url": "https://doi.org/10.3389/fmed.2026.2016939"
+        }
+      ],
+      "is_preprint": false,
+      "has_earlier_preprint": null,
+      "overlap_with_daily": false,
+      "overlap_with_prior_weekly": false
+    },
+    {
+      "title": "Three-year extension reports sustained responses among mirikizumab-treated Crohn’s patients",
+      "authors_source": "Laharie et al.; Inflammatory Bowel Diseases (2026-12-02)",
+      "publication_type": "Peer-reviewed research",
+      "takeaway": "The VIVID-2 interim analysis reports clinical and endoscopic outcomes through three years.",
+      "what_happened": "The open-label extension observed sustained outcomes for many continuing participants and reported a safety profile consistent with earlier analyses.",
+      "method": "Interim follow-up in an open-label extension, stratified by endoscopic response at entry from the preceding study.",
+      "why_it_matters": "Human endoscopic outcomes offer translational context for barrier and inflammation endpoints in preclinical research.",
+      "read_first": "Check the analysis populations, missing-data assumptions and endoscopic outcome definitions before comparing percentages.",
+      "caveat": "This is an interim open-label analysis of extension participants without a concurrent randomized control.",
+      "priority": "#6",
+      "tags": [
+        "Crohn’s disease",
+        "Clinical evidence",
+        "IL-23"
+      ],
+      "sources": [
+        {
+          "label": "Primary publisher article",
+          "url": "https://doi.org/10.1093/ibd/izag252"
+        }
+      ],
+      "is_preprint": false,
+      "has_earlier_preprint": null,
+      "overlap_with_daily": false,
+      "overlap_with_prior_weekly": false
+    },
+    {
+      "title": "A culture vessel spatially patterns hormone-producing cells in large organoids",
+      "authors_source": "Suga, Sugiura, Onuki-Nagasaki et al.; Frontiers in Endocrinology (2026-12-01)",
+      "publication_type": "Peer-reviewed research",
+      "takeaway": "A chemical gradient generated different pituitary cell populations on opposite sides of an organoid.",
+      "what_happened": "The device applied a localized differentiation cue to stem-cell-derived pituitary–hypothalamic organoids, spatially separating two hormone-producing cell populations.",
+      "method": "A culture vessel that establishes a concentration gradient, plus region-specific endocrine marker staining.",
+      "why_it_matters": "Spatially controlled differentiation is a design option when uniform media exposure cannot reproduce native tissue organization.",
+      "read_first": "Compare the measured gradient with the distribution of hormone-positive cells.",
+      "caveat": "The result is a proof of concept in an endocrine organoid; it does not yet establish transferability to other tissues.",
+      "priority": "#7",
+      "tags": [
+        "Organoid engineering",
+        "Spatial patterning",
+        "Differentiation"
+      ],
+      "sources": [
+        {
+          "label": "Primary publisher article",
+          "url": "https://doi.org/10.3389/fendo.2026.1801238"
+        }
+      ],
+      "is_preprint": false,
+      "has_earlier_preprint": null,
+      "overlap_with_daily": false,
+      "overlap_with_prior_weekly": false
+    },
+    {
+      "title": "Native heart comparisons expose maturity gaps in cardiac organoids",
+      "authors_source": "Wang et al.; Stem Cells (2026-11-26)",
+      "publication_type": "Peer-reviewed research",
+      "takeaway": "Cardiac organoids contained more diverse cell types than 2D cultures but remained immature relative to adult heart tissue.",
+      "what_happened": "A single-cell comparison found metabolic immaturity across engineered cardiomyocyte formats and a proliferative fibroblast population not observed in the native heart references.",
+      "method": "Single-cell transcriptomic comparisons of 2D iPSC-derived cardiomyocytes, 3D cardiac organoids, and fetal and adult heart.",
+      "why_it_matters": "Benchmarking multiple cell types against native tissue can expose model-specific states that would otherwise be mistaken for normal physiology.",
+      "read_first": "Read the native-versus-engineered comparisons for non-cardiomyocytes as well as cardiomyocytes.",
+      "caveat": "Transcriptomic resemblance does not establish adult-like tissue function; results depend on the protocols and reference datasets studied.",
+      "priority": "#8",
+      "tags": [
+        "Organoids",
+        "Single-cell analysis",
+        "Tissue benchmarking"
+      ],
+      "sources": [
+        {
+          "label": "Primary publisher article",
+          "url": "https://doi.org/10.1093/stmcls/sxag067"
+        }
+      ],
+      "is_preprint": false,
+      "has_earlier_preprint": null,
+      "overlap_with_daily": false,
+      "overlap_with_prior_weekly": false
+    },
+    {
+      "title": "Diet score tracks microbiome diversity but not measured IBD activity",
+      "authors_source": "Cosier, Neri, Zhang et al.; Journal of the Academy of Nutrition and Dietetics (2026-11-26)",
+      "publication_type": "Peer-reviewed research",
+      "takeaway": "A more anti-inflammatory dietary score was associated with greater bacterial diversity, not with lower measured disease activity.",
+      "what_happened": "Adults with and without IBD showed differences in bacterial diversity and composition across dietary score strata, without a significant association with clinical disease activity or fecal calprotectin.",
+      "method": "Cross-sectional Australian cohort comparing dietary inflammatory scores with stool microbiota and disease measures.",
+      "why_it_matters": "The dissociation illustrates why microbial and intestinal inflammation endpoints should not be treated as interchangeable.",
+      "read_first": "Read the null disease activity and calprotectin results alongside the diversity comparisons.",
+      "caveat": "Dietary exposure is observational; the study cannot establish that changing diet caused the microbial differences.",
+      "priority": "#9",
+      "tags": [
+        "Diet",
+        "Gut microbiome",
+        "IBD"
+      ],
+      "sources": [
+        {
+          "label": "Primary publisher article",
+          "url": "https://doi.org/10.1016/j.jand.2026.156943"
+        }
+      ],
+      "is_preprint": false,
+      "has_earlier_preprint": null,
+      "overlap_with_daily": false,
+      "overlap_with_prior_weekly": false
+    },
+    {
+      "title": "A review compares engineering and validation trade-offs for non-animal models",
+      "authors_source": "Ganapathisankarakrishnan, Murali, Shaji et al.; In Vitro Models (2026-11-26)",
+      "publication_type": "Peer-reviewed review",
+      "takeaway": "Model choice trades off physiological complexity, manufacturing consistency and scalability.",
+      "what_happened": "The review compares spheroids, organoids, engineered tissue platforms and microphysiological systems with attention to design, manufacture and validation.",
+      "method": "Comparative review of non-animal model platforms and implementation requirements.",
+      "why_it_matters": "Useful for matching a platform’s complexity to the biological question and the evidence needed to validate it.",
+      "read_first": "Start with the cross-platform comparisons and the discussion of reproducibility and validation.",
+      "caveat": "The review compares published examples rather than reporting a controlled head-to-head benchmark.",
+      "priority": "#10",
+      "tags": [
+        "New Approach Methodologies",
+        "Model validation",
+        "Biomanufacturing"
+      ],
+      "sources": [
+        {
+          "label": "Primary publisher article",
+          "url": "https://doi.org/10.1007/s44164-026-00164-4"
+        }
+      ],
+      "is_preprint": false,
+      "has_earlier_preprint": null,
+      "overlap_with_daily": false,
+      "overlap_with_prior_weekly": false
+    }
+  ]
+}
