@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-06",
+  "stories": [
+    {
+      "title": "Human colonic organoids reproduce inflammatory injury across passages",
+      "takeaway": "The same inflammatory challenge produced repeatable epithelial responses across passages, while drug responses varied among donor lines.",
+      "what_happened": "Liu and colleagues reproduced inflammatory and barrier changes in human colonic organoids after applying the challenge anew at later passages. They also observed distinct responses to the agents tested across donor-derived lines.",
+      "why_it_matters": "Separating assay reproducibility from donor-to-donor variability helps clarify what an organoid drug screen can measure.",
+      "caveat": "This is an induced epithelial model with a small donor panel; it does not show that inflammation persists without a new challenge or that the assay predicts patient response.",
+      "tags": [
+        "Ulcerative colitis",
+        "Colonic organoids",
+        "Epithelial barrier",
+        "Drug screening"
+      ],
+      "sources": [
+        {
+          "label": "Journal of Inflammation Research (November 26, 2026)",
+          "url": "https://doi.org/10.2147/JIR.S645963"
+        }
+      ]
+    }
+  ]
+}
