@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-07",
+  "stories": [
+    {
+      "title": "Meal structure alters the human duodenal microbiome",
+      "takeaway": "Whole peas and pea flour elicited different microbial responses in the upper small intestine.",
+      "what_happened": "Warren and colleagues reported a randomized four-way crossover study of 12 healthy adults in Nature Communications on December 3, 2026. Direct duodenal sampling and shotgun metagenomics revealed higher microbial diversity after whole peas than flour, alongside associations with luminal metabolites and gut hormones.",
+      "why_it_matters": "Direct sampling offers a useful human benchmark for studying diet–microbiome interactions beyond stool-based measurements.",
+      "caveat": "The small healthy-adult cohort and short post-meal observation period limit generalization to chronic intestinal disease; microbial associations do not establish causality.",
+      "tags": [
+        "Small intestine",
+        "Microbiome",
+        "Nutrition",
+        "Metagenomics"
+      ],
+      "sources": [
+        {
+          "label": "Nature Communications — peer-reviewed article in press",
+          "url": "https://doi.org/10.1038/s41467-026-80177-5"
+        }
+      ]
+    }
+  ]
+}
