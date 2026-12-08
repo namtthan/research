@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-08",
+  "stories": [
+    {
+      "title": "DECTIN-1 review expands the picture of microbial recognition and immunity",
+      "takeaway": "DECTIN-1 recognizes more than fungal beta-glucans and can participate in both inflammatory and anti-inflammatory responses.",
+      "what_happened": "Cynthia Turnbull reviewed the receptor's diverse ligands, cellular distribution and roles in disease in Communications Biology, published online December 5, 2026. The review discusses recognition of microbial and endogenous ligands by a receptor expressed on immune and epithelial cells.",
+      "why_it_matters": "Understanding context-dependent pattern recognition can inform the design of host–microbe co-culture models and interpretation of inflammatory readouts.",
+      "caveat": "This is a review, not a new experimental demonstration; receptor effects depend on cell type, ligand and disease context.",
+      "tags": [
+        "Innate immunity",
+        "Host–microbe interactions",
+        "DECTIN-1",
+        "Review"
+      ],
+      "sources": [
+        {
+          "label": "Communications Biology — review",
+          "url": "https://doi.org/10.1038/s42003-026-11528-7"
+        }
+      ]
+    }
+  ]
+}
