@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-09",
+  "stories": [
+    {
+      "title": "Multi-organoid image benchmark supports automated detection and segmentation",
+      "takeaway": "A new public data descriptor provides a benchmark for computational organoid image analysis.",
+      "what_happened": "Denghui Liu, Xu Lin and colleagues published a multi-organoid detection and segmentation benchmark in Scientific Data on December 3, 2026.",
+      "why_it_matters": "Shared image benchmarks can help compare automated organoid quantification methods and improve reproducibility.",
+      "caveat": "A benchmark is not evidence that an algorithm generalizes to every organoid type, imaging setup or biological endpoint.",
+      "tags": [
+        "Organoids",
+        "Image analysis",
+        "Benchmark",
+        "Data descriptor"
+      ],
+      "sources": [
+        {
+          "label": "Scientific Data — original data descriptor",
+          "url": "https://doi.org/10.1038/s41597-026-08975-6"
+        }
+      ]
+    }
+  ]
+}
