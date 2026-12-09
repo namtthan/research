@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-09",
+  "stories": [
+    {
+      "title": "A dual-gel intestine chip adds a stromal and vascular-like interface",
+      "authors_source": "Bianchi, da Silva, de Araujo et al.; ACS Applied Bio Materials (2026-12-03)",
+      "publication_type": "Peer-reviewed research",
+      "takeaway": "Separate collagen compartments accommodate fibroblasts and endothelial cells beside an intestinal epithelial layer.",
+      "what_happened": "The group built a compartmentalized model and examined epithelial junctions and permeability.",
+      "method": "Dual-gel microfluidic device with matrix-embedded stromal and endothelial cells and an HT29 epithelial layer.",
+      "why_it_matters": "Separating tissue compartments lets model developers ask which component is responsible for a barrier change.",
+      "read_first": "Start with device layout, then compare junction staining and permeability.",
+      "caveat": "The architecture does not establish mature perfusable intestinal vasculature, and HT29 is a transformed line.",
+      "priority": "#1",
+      "tags": [
+        "Gut-on-chip",
+        "Barrier function",
+        "Stroma"
+      ],
+      "sources": [
+        {
+          "label": "Primary article (DOI)",
+          "url": "https://doi.org/10.1021/acsabm.6c01283"
+        }
+      ],
+      "is_preprint": false,
+      "has_earlier_preprint": null,
+      "overlap_with_daily": false,
+      "overlap_with_prior_weekly": false
+    },
+    {
+      "title": "Self-organizing intestinal organoids show rhythmic contractions",
+      "authors_source": "Shen, Wang, Li et al.; Organoid Research (2026-12-07)",
+      "publication_type": "Peer-reviewed research",
+      "takeaway": "Centimeter-scale human intestinal organoids generated peristaltic-like movement without externally imposed chip actuation.",
+      "what_happened": "The organoids combined epithelial, mesenchymal, muscle, neuronal, immune and vascular cell populations and were used to model selected disease features.",
+      "method": "Human iPSC-derived, self-organizing intestinal organoids with cell-composition and motion measurements.",
+      "why_it_matters": "Endogenous contractions offer a useful comparison for models that impose mechanical signals from outside.",
+      "read_first": "Start with motion recordings and evidence for the different cell lineages.",
+      "caveat": "Movement does not establish adult, patient-level intestinal function; the authors report a commercial relationship to the organoids.",
+      "priority": "#2",
+      "tags": [
+        "Intestinal organoids",
+        "Motility",
+        "Model validation"
+      ],
+      "sources": [
+        {
+          "label": "Primary article (DOI)",
+          "url": "https://doi.org/10.36922/OR026390035"
+        }
+      ],
+      "is_preprint": false,
+      "has_earlier_preprint": null,
+      "overlap_with_daily": false,
+      "overlap_with_prior_weekly": false
+    },
+    {
+      "title": "Mechanical properties of epithelial substrates change the permeability model",
+      "authors_source": "Rando, Luo, Fiore, Cantini and Soncini; Advanced Healthcare Materials (2026-12-03)",
+      "publication_type": "Peer-reviewed research",
+      "takeaway": "Substrate mechanics can influence the cell state used in an intestinal drug-permeability assay.",
+      "what_happened": "The authors used engineered substrates spanning a small-intestine stiffness range and measured epithelial differentiation and transport.",
+      "method": "Engineered substrates with controlled stiffness; epithelial phenotype and permeability measurements.",
+      "why_it_matters": "A barrier benchmark can depend on what the cells grow on, not just which cells are seeded.",
+      "read_first": "Compare differentiation and permeability across the stiffness conditions.",
+      "caveat": "An in-vitro permeability assay does not establish how much drug a patient absorbs.",
+      "priority": "#3",
+      "tags": [
+        "Mechanobiology",
+        "Intestinal barrier",
+        "Permeability"
+      ],
+      "sources": [
+        {
+          "label": "Primary article (DOI)",
+          "url": "https://doi.org/10.1002/adhm.72047"
+        }
+      ],
+      "is_preprint": false,
+      "has_earlier_preprint": null,
+      "overlap_with_daily": false,
+      "overlap_with_prior_weekly": false
+    },
+    {
+      "title": "Open-source design tool automates parts of microfluidic spheroid-trap design",
+      "authors_source": "Emmerich, Kaal, Menzani et al.; Communications Biology (2026-12-09)",
+      "publication_type": "Peer-reviewed research",
+      "takeaway": "A computational design workflow generated microfluidic traps that were then fabricated and tested.",
+      "what_happened": "The team compared simulated and measured flow, tested reproducible trapping and demonstrated vascularization of mesenchymal spheroids on-chip.",
+      "method": "Design automation with microfluidic fabrication, particle velocimetry and spheroid experiments.",
+      "why_it_matters": "The validation chain is a useful model for turning CAD and simulation into a reusable fabrication workflow.",
+      "read_first": "Compare measured flow and trapping performance with the design predictions.",
+      "caveat": "Mesenchymal spheroids are one demonstration; performance does not carry over automatically to all organoids.",
+      "priority": "#4",
+      "tags": [
+        "Microfluidics",
+        "Spheroids",
+        "Design automation"
+      ],
+      "sources": [
+        {
+          "label": "Primary article (DOI)",
+          "url": "https://doi.org/10.1038/s42003-026-11195-8"
+        }
+      ],
+      "is_preprint": false,
+      "has_earlier_preprint": null,
+      "overlap_with_daily": false,
+      "overlap_with_prior_weekly": false
+    },
+    {
+      "title": "Epithelial shells buckle across scales as mechanics and geometry change",
+      "authors_source": "Chahare, Ouzeri, Wilson et al.; Nature (2026-12-09)",
+      "publication_type": "Peer-reviewed research",
+      "takeaway": "Cell contractility, tissue viscoelasticity and shell geometry help explain different patterns of epithelial wrinkling and folding.",
+      "what_happened": "The authors interpreted experiments on curved epithelial sheets using a model connecting cellular forces to tissue-scale shape changes.",
+      "method": "Controlled epithelial-shell deformation and computational modeling of active tissue mechanics.",
+      "why_it_matters": "Engineered epithelial shape can be a mechanical outcome, distinct from lineage identity or disease.",
+      "read_first": "Compare the shape changes during deflation with competing model predictions.",
+      "caveat": "The model isolates general epithelial mechanics; it is not a test of intestinal disease or barrier permeability.",
+      "priority": "#5",
+      "tags": [
+        "Mechanobiology",
+        "Epithelium",
+        "Morphogenesis"
+      ],
+      "sources": [
+        {
+          "label": "Primary article (DOI)",
+          "url": "https://doi.org/10.1038/s41586-026-11377-8"
+        }
+      ],
+      "is_preprint": false,
+      "has_earlier_preprint": null,
+      "overlap_with_daily": false,
+      "overlap_with_prior_weekly": false
+    },
+    {
+      "title": "Two factors shift secretory cell lineages in chicken intestinal organoids",
+      "authors_source": "Kang, Yoon, Lee et al.; Scientific Reports (2026-12-08)",
+      "publication_type": "Peer-reviewed research",
+      "takeaway": "FGF13 and FGF14 were linked to different secretory cell fates in an embryonic chicken model.",
+      "what_happened": "The authors reported enteroendocrine effects for FGF13 and goblet-cell expansion for FGF14; the latter coincided with barrier dysfunction.",
+      "method": "Embryonic chicken small-intestinal organoids, single-cell RNA profiling and lineage-focused perturbations.",
+      "why_it_matters": "More goblet cells do not necessarily mean improved barrier performance; composition and function should be measured separately.",
+      "read_first": "Compare the lineage shifts with functional barrier findings.",
+      "caveat": "An embryonic avian system does not establish that the same regulators control human intestinal development.",
+      "priority": "#6",
+      "tags": [
+        "Intestinal organoids",
+        "Secretory lineages",
+        "Barrier function"
+      ],
+      "sources": [
+        {
+          "label": "Primary article (DOI)",
+          "url": "https://doi.org/10.1038/s41598-026-83536-w"
+        }
+      ],
+      "is_preprint": false,
+      "has_earlier_preprint": null,
+      "overlap_with_daily": false,
+      "overlap_with_prior_weekly": false
+    },
+    {
+      "title": "Combined host and microbiome profiles do not outperform a host-only baseline in this IBD reanalysis",
+      "authors_source": "Shi et al.; Immunologic Research (2026-12-03)",
+      "publication_type": "Peer-reviewed research",
+      "takeaway": "In the reported comparisons, more data modalities did not translate into better predictive performance.",
+      "what_happened": "The model found exploratory groupings, but they were not fully stable and no tested cross-omics association survived the primary multiple-testing correction.",
+      "method": "Multimodal variational autoencoder applied to 95 paired visits from 86 participants, with patient-disjoint evaluation and a host-only baseline.",
+      "why_it_matters": "The negative result sets a useful bar for added value and independent validation in microbiome analyses.",
+      "read_first": "Start with the host-only comparison, cluster stability and corrected associations.",
+      "caveat": "An independent paired cohort did not validate the full model; the clusters are not established patient subtypes.",
+      "priority": "#7",
+      "tags": [
+        "IBD",
+        "Microbiome",
+        "Multi-omics"
+      ],
+      "sources": [
+        {
+          "label": "Primary article (DOI)",
+          "url": "https://doi.org/10.1007/s12026-026-09891-y"
+        }
+      ],
+      "is_preprint": false,
+      "has_earlier_preprint": null,
+      "overlap_with_daily": false,
+      "overlap_with_prior_weekly": false
+    },
+    {
+      "title": "A national IBD cohort tracks care and outcomes through the biologic era",
+      "authors_source": "Atia, Focht, Friss et al.; Journal of Crohn’s and Colitis (2026-12-04)",
+      "publication_type": "Cohort synthesis with updated analyses",
+      "takeaway": "A nationwide linked cohort provides longitudinal clinical context that small experimental systems cannot capture.",
+      "what_happened": "The report synthesizes prior cohort analyses and updates incidence, treatment use and clinical outcomes in Israel.",
+      "method": "Health-system cohort records, individually matched non-IBD controls and a synthesis of 48 analyses within the same program.",
+      "why_it_matters": "Population context can help prioritize which outcomes matter when designing translational models.",
+      "read_first": "Start with the population definition and age-stratified trends.",
+      "caveat": "Associations about treatment timing are observational; repeated analyses within one cohort are not independent replication.",
+      "priority": "#8",
+      "tags": [
+        "IBD",
+        "Epidemiology",
+        "Translation"
+      ],
+      "sources": [
+        {
+          "label": "Primary article (DOI)",
+          "url": "https://doi.org/10.1093/ecco-jcc/jjag202"
+        }
+      ],
+      "is_preprint": false,
+      "has_earlier_preprint": null,
+      "overlap_with_daily": false,
+      "overlap_with_prior_weekly": false
+    },
+    {
+      "title": "Review: selecting immune functions for organ-on-chip models",
+      "authors_source": "Stephan, Sobolieva and Mosig; Advanced Healthcare Materials (2026-12-06)",
+      "publication_type": "Peer-reviewed review",
+      "takeaway": "A model’s immune relevance depends on what its immune cells do, not just whether they are present.",
+      "what_happened": "The review surveys immune-competent chip designs and challenges in representing human immune responses in vitro.",
+      "method": "Literature review comparing immune integration strategies and model capabilities.",
+      "why_it_matters": "Use it to match immune readouts to the specific biological question before adding complexity.",
+      "read_first": "Compare the functional evidence across the reviewed designs.",
+      "caveat": "The article reviews heterogeneous models and does not directly benchmark them under common conditions.",
+      "priority": "#9",
+      "tags": [
+        "Organ-on-chip",
+        "Immune co-culture",
+        "Review"
+      ],
+      "sources": [
+        {
+          "label": "Primary article (DOI)",
+          "url": "https://doi.org/10.1002/adhm.72061"
+        }
+      ],
+      "is_preprint": false,
+      "has_earlier_preprint": null,
+      "overlap_with_daily": false,
+      "overlap_with_prior_weekly": false
+    },
+    {
+      "title": "Evidence map compares extracellular-vesicle studies across organ chips",
+      "authors_source": "Himanshu, Gunjan, Ahmad et al.; Beni-Suef University Journal of Basic and Applied Sciences (2026-12-04)",
+      "publication_type": "Systematic review and evidence map",
+      "takeaway": "A cross-model map shows where vesicle sources, disease models and chip readouts have been studied together.",
+      "what_happened": "Included studies reported model-specific changes in repair and inflammation across several tissues.",
+      "method": "Systematic literature review and evidence mapping across chip configurations, vesicle sources and disease contexts.",
+      "why_it_matters": "The map can help choose a comparator and flag where methods are too different to compare directly.",
+      "read_first": "Start with the evidence map and readouts for the organ most relevant to your question.",
+      "caveat": "Heterogeneous preclinical chip studies do not establish comparative efficacy in patients.",
+      "priority": "#10",
+      "tags": [
+        "Organ-on-chip",
+        "Extracellular vesicles",
+        "Evidence mapping"
+      ],
+      "sources": [
+        {
+          "label": "Primary article (DOI)",
+          "url": "https://doi.org/10.1186/s43088-026-00863-7"
+        }
+      ],
+      "is_preprint": false,
+      "has_earlier_preprint": null,
+      "overlap_with_daily": false,
+      "overlap_with_prior_weekly": false
+    }
+  ]
+}
