@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-10",
+  "stories": [
+    {
+      "title": "Human forebrain organoids provide a testbed for spontaneous network dynamics",
+      "takeaway": "Researchers used electrophysiological recordings to examine functional organization in human forebrain organoids.",
+      "what_happened": "Naoya Itatani and Melissa Zavaglia reported an analysis of spontaneous activity from 45 human forebrain organoids using eight-channel multielectrode arrays in Communications Biology, published online December 7, 2026.",
+      "why_it_matters": "Quantitative electrophysiology can complement structural characterization when assessing functional maturation of engineered neural tissues.",
+      "caveat": "Sparse electrode sampling and spontaneous activity alone cannot establish equivalence to intact human brain networks.",
+      "tags": [
+        "Organoids",
+        "Neural engineering",
+        "Electrophysiology"
+      ],
+      "sources": [
+        {
+          "label": "Communications Biology — original article",
+          "url": "https://doi.org/10.1038/s42003-026-11439-7"
+        }
+      ]
+    }
+  ]
+}
