@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-11",
+  "type": "industry_job_shortlist",
+  "title": "Industry Role Shortlist",
+  "scope": {
+    "geography": "Bay Area prioritized; selected U.S. alternatives included when the technical overlap is strong.",
+    "selection_rule": "Openings checked against public employer postings on December 11; recommendations reflect technical fit and published requirements."
+  },
+  "jobs": [
+    {
+      "priority": 1,
+      "recommendation": "APPLY",
+      "title": "Postdoctoral Fellow, Complex in Vitro Systems Lab (Homan Lab)",
+      "company": "Genentech",
+      "location": "South San Francisco, CA",
+      "term": "Full-time, fixed-term industry postdoc",
+      "work_arrangement": "Lab-based",
+      "salary": {
+        "min_usd": null,
+        "max_usd": 106500,
+        "period": "year",
+        "note": "The lower endpoint is malformed in the official listing. Relocation benefits are listed."
+      },
+      "posting_status_checked": "2026-12-11",
+      "posting_status": "Official posting available; requisition 202612-131222. No employer closing date shown.",
+      "posting_links": [
+        {
+          "label": "Official posting",
+          "url": "https://careers.gene.com/us/en/job/202612-131222/Postdoctoral-Fellow-Complex-in-Vitro-Systems-Lab-Homan-Lab"
+        }
+      ],
+      "job_description": "Lead development of a membrane-free human alveolar barrier model and study lung injury and recovery with functional barrier measurements and single-cell profiling.",
+      "key_must_have_requirements": [
+        "PhD in bioengineering, respiratory biology, systems biology or a related field",
+        "At least one accepted or published first-author paper"
+      ],
+      "why_good_match": "Direct overlap with organ-chip design, permeability measurement, and barrier-model validation.",
+      "gaps_or_risks": [
+        "Respiratory biology and single-cell/multi-omics are preferred; clarify the project’s training support."
+      ],
+      "resume_tailoring": [
+        "Highlight a published example of isolating mechanical variables and validating barrier function."
+      ],
+      "immediate_action_now": "If the degree requirement is met, prioritize an application that explains how organ-chip validation skills transfer to lung injury and recovery."
+    },
+    {
+      "priority": 2,
+      "recommendation": "APPLY",
+      "title": "Validation Fellow",
+      "company": "Arcadia Science",
+      "location": "Emeryville, CA",
+      "work_arrangement": "Onsite",
+      "term": "Three-month fellowship",
+      "salary": {
+        "min_usd": 8000,
+        "max_usd": 12000,
+        "period": "month",
+        "note": "Monthly fellowship stipend; temporary travel and relocation support available."
+      },
+      "posting_status_checked": "2026-12-11",
+      "posting_status": "Employer application form active; employer expects monthly reviews.",
+      "posting_links": [
+        {
+          "label": "Official posting",
+          "url": "https://job-boards.greenhouse.io/arcadiascience/jobs/4273753009"
+        }
+      ],
+      "job_description": "Develop and validate cell-based and organism-based assays across a variety of research systems.",
+      "key_must_have_requirements": [
+        "Relevant PhD",
+        "Hands-on cell- or organism-based assay development",
+        "Core cell and molecular biology skills"
+      ],
+      "why_good_match": "A Bay Area option for recent PhDs with assay development and quantitative phenotyping experience.",
+      "gaps_or_risks": [
+        "Short fellowship rather than a permanent scientist role; not specifically an organ-on-chip position."
+      ],
+      "resume_tailoring": [
+        "Use public examples of assay troubleshooting and quantitative characterization."
+      ],
+      "immediate_action_now": "Apply with a résumé and responses to the application questions if a three-month appointment fits."
+    },
+    {
+      "priority": 3,
+      "recommendation": "APPLY",
+      "title": "Ph.D. Laboratory Scientist I",
+      "company": "Hesperos",
+      "location": "Orlando, FL",
+      "work_arrangement": "Lab-based",
+      "term": "Not specified",
+      "salary": null,
+      "posting_status_checked": "2026-12-11",
+      "posting_status": "The employer’s careers page lists this position and an application link.",
+      "posting_links": [
+        {
+          "label": "Official posting",
+          "url": "https://hesperosinc.com/careers/"
+        }
+      ],
+      "job_description": "Design studies, collect and interpret data, and report findings for a human tissue-model company.",
+      "key_must_have_requirements": [
+        "PhD-level training",
+        "Experience designing experiments, collecting and analyzing data, and reporting findings"
+      ],
+      "why_good_match": "The employer explicitly values organ-on-chip, organoid and microphysiological-system experience.",
+      "gaps_or_risks": [
+        "Outside the Bay Area; posting does not distinguish level-specific requirements or list compensation."
+      ],
+      "resume_tailoring": [
+        "Highlight public examples covering study design, model validation and data analysis."
+      ],
+      "immediate_action_now": "Use the shared scientist application link; ask which level is appropriate."
+    },
+    {
+      "priority": 4,
+      "recommendation": "STRETCH",
+      "title": "Microfluidics Fabrication Specialist",
+      "company": "SynVivo",
+      "location": "Huntsville, AL",
+      "term": "Term not posted",
+      "work_arrangement": "Lab-based",
+      "salary": null,
+      "posting_status_checked": "2026-12-11",
+      "posting_status": "The employer’s careers page advertises this fabrication position.",
+      "posting_links": [
+        {
+          "label": "Official posting",
+          "url": "https://www.synvivobio.com/careers/"
+        }
+      ],
+      "job_description": "Fabricate, assemble, test, and perform quality checks on organ-on-chip devices and instrumentation.",
+      "key_must_have_requirements": [
+        "Hands-on fabrication, assembly, or testing ability",
+        "Ability to follow production procedures and document quality checks"
+      ],
+      "why_good_match": "Useful for microfluidic device fabrication and quality control.",
+      "gaps_or_risks": [
+        "Production role, not an organ-chip research scientist role."
+      ],
+      "resume_tailoring": [
+        "Use a published fabrication example that shows repeatability and quality checks."
+      ],
+      "immediate_action_now": "Consider only if the production scope fits."
+    }
+  ]
+}
