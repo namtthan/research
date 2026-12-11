@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-11",
+  "stories": [
+    {
+      "title": "DNA-based cellular recorders track gut signals and bacterial lineages",
+      "takeaway": "Improved CRISPR adaptation machinery enables noninvasive monitoring of biological signals in the gut.",
+      "what_happened": "Yim, Jang, Wang and colleagues reported engineered cellular recording systems in Nature Chemical Biology, published online December 10, 2026. The study demonstrates recording of dietary signals and bacterial lineage dynamics using fecal readouts.",
+      "why_it_matters": "Time-resolved microbial measurements could complement conventional endpoint profiling in host–microbiome research.",
+      "caveat": "A recorder measures signals accessible to its engineered cells; it does not directly establish host responses or clinical validity.",
+      "tags": [
+        "Synthetic biology",
+        "Gut microbiome",
+        "Molecular recording"
+      ],
+      "sources": [
+        {
+          "label": "Nature Chemical Biology — original article",
+          "url": "https://doi.org/10.1038/s41589-026-02401-z"
+        }
+      ]
+    }
+  ]
+}
