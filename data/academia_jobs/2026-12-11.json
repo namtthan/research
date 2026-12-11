@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-11",
+  "type": "academia_job_shortlist",
+  "title": "Academia Job Shortlist",
+  "scope": {
+    "geography": "Bay Area prioritized; selected U.S. alternatives included when the technical overlap is strong.",
+    "selection_rule": "Openings checked against public employer postings on December 11; recommendations reflect technical fit and published requirements."
+  },
+  "jobs": [
+    {
+      "priority": 1,
+      "recommendation": "APPLY",
+      "title": "Assistant/Associate Project Scientist, Microphysiological Systems & Stem Cell Biology",
+      "company": "UC Berkeley, Stahl Lab",
+      "location": "Berkeley, CA",
+      "work_arrangement": "Full-time",
+      "term": "One year initially; renewable subject to funding and performance",
+      "salary": {
+        "min_usd": 79400,
+        "max_usd": 119500,
+        "period": "year",
+        "note": "Posted full-time estimate across ranks."
+      },
+      "posting_status_checked": "2026-12-11",
+      "posting_status": "Accepts applications through Dec 20 at 11:59 p.m. Pacific; Dec 3 review date has passed, so consideration depends on the position still being unfilled.",
+      "posting_links": [
+        {
+          "label": "Official posting",
+          "url": "https://aprecruit.berkeley.edu/JPF05628"
+        }
+      ],
+      "job_description": "Build and characterize human stem-cell-derived multi-tissue chips for metabolism and aging studies.",
+      "key_must_have_requirements": [
+        "PhD or equivalent degree required at application"
+      ],
+      "why_good_match": "Direct overlap with organ-on-chip fabrication, PDMS microfluidics, human tissue models, and in-device assays.",
+      "gaps_or_risks": [
+        "Verify degree conferral before applying; directed iPSC differentiation and cell-line genome engineering are preferred."
+      ],
+      "resume_tailoring": [
+        "Lead with a public example of PDMS chip fabrication and quantitative model validation."
+      ],
+      "immediate_action_now": "If the degree requirement is met, apply with a CV, cover letter and three reference contacts promptly."
+    },
+    {
+      "priority": 2,
+      "recommendation": "STRETCH",
+      "title": "Postdoctoral Scholar, Micro/Nanofabrication and Electrical Microsystems for Biological Tissue Processing",
+      "company": "Stanford University, Sindy Tang Lab",
+      "location": "Stanford, CA",
+      "work_arrangement": "Lab-based",
+      "term": "1–2 years initially; extension possible",
+      "salary": {
+        "min_usd": 79056,
+        "max_usd": null,
+        "period": "year",
+        "note": "Advertised FY27 university minimum."
+      },
+      "posting_status_checked": "2026-12-11",
+      "posting_status": "Official Stanford posting lists rolling review and a flexible start.",
+      "posting_links": [
+        {
+          "label": "Official posting",
+          "url": "https://postdocs.stanford.edu/prospective/opportunities/open-postdoctoral-position-faculty-mentor-sindy-tang"
+        }
+      ],
+      "job_description": "Build microfabricated tools and electrical microsystems for spatial analysis and processing of biological tissue.",
+      "key_must_have_requirements": [
+        "Relevant engineering or physical-science PhD",
+        "Hands-on micro/nanofabrication",
+        "Independent design, fabrication and troubleshooting of microscale devices"
+      ],
+      "why_good_match": "Microfluidic design, device iteration and work with biological samples are directly relevant.",
+      "gaps_or_risks": [
+        "High-resolution nanofabrication, microelectronics and microscale electrical control are key areas to assess."
+      ],
+      "resume_tailoring": [
+        "Choose one publicly documented device and describe personal design, fabrication and validation contributions."
+      ],
+      "immediate_action_now": "Prepare the CV, a one-page device description and a brief research statement for the rolling review."
+    },
+    {
+      "priority": 3,
+      "recommendation": "STRETCH",
+      "title": "Postdoctoral Research Scientist, AI and Modeling for Autonomous Laboratories",
+      "company": "Stanford University, Mark Musen",
+      "location": "Stanford, CA",
+      "term": "Two years, renewable; ASAP start",
+      "work_arrangement": "Multidisciplinary research",
+      "salary": {
+        "min_usd": 80000,
+        "max_usd": 85000,
+        "period": "year",
+        "note": "Employer-posted annual base range."
+      },
+      "posting_status_checked": "2026-12-11",
+      "posting_status": "Listed in Stanford’s open postdoctoral opportunities; no stated deadline.",
+      "posting_links": [
+        {
+          "label": "Official posting",
+          "url": "https://postdocs.stanford.edu/prospective/opportunities/open-postdoctoral-position-faculty-mentor-mark-musen"
+        }
+      ],
+      "job_description": "Convert bench procedures into specifications for programmable cloud laboratories and help other researchers adopt automated workflows.",
+      "key_must_have_requirements": [
+        "Earned doctorate in a related field",
+        "Firsthand experimental workflow experience",
+        "Ability to turn informal procedures into precise specifications"
+      ],
+      "why_good_match": "Experimental protocol standardization and laboratory automation, rather than direct tissue-chip research.",
+      "gaps_or_risks": [
+        "Whether custom live-cell or tissue-chip workflows are in scope is unconfirmed."
+      ],
+      "resume_tailoring": [
+        "Highlight a published example of converting a fabrication procedure into a reproducible protocol with quality checks."
+      ],
+      "immediate_action_now": "Review the workflow-modeling scope before applying with the requested cover letter, CV, and three reference names."
+    }
+  ]
+}
