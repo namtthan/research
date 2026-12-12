@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-12",
+  "stories": [
+    {
+      "title": "Prebiotics and lactoferrin improve selected outcomes of infant iron fortification",
+      "takeaway": "Adding galacto-oligosaccharides (GOS) to iron supplementation shifted a targeted bacterial ratio at one month, while combining GOS and lactoferrin improved haemoglobin gains at six months.",
+      "what_happened": "Nyilima and colleagues reported a double-blind factorial randomized trial involving 288 Kenyan infants in Nature Communications, published online December 11, 2026. Haemoglobin rose by 8.5 g/L with the combined formulation versus 4.8 g/L with iron alone.",
+      "why_it_matters": "The trial illustrates why microbiome endpoints and host nutritional outcomes should be assessed together when evaluating dietary interventions.",
+      "caveat": "The bacterial ratio represents selected taxa rather than the entire microbiome; early between-group differences attenuated by six months. There was no iron-free control.",
+      "tags": [
+        "Gut microbiome",
+        "Prebiotics",
+        "Clinical trial",
+        "Nutrition"
+      ],
+      "sources": [
+        {
+          "label": "Nature Communications — original article",
+          "url": "https://doi.org/10.1038/s41467-026-80092-9"
+        }
+      ]
+    }
+  ]
+}
