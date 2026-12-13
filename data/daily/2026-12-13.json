@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-13",
+  "stories": [
+    {
+      "title": "Akkermansia-derived vesicles retain protective activity after microbiota depletion",
+      "takeaway": "Cell-free bacterial vesicles protected against intestinal infection in antibiotic-treated mice even when the live parent bacterium no longer provided protection.",
+      "what_happened": "Rao and colleagues compared live Akkermansia muciniphila with isolated extracellular vesicles in mice and Caco-2 monolayers. Their Nature Communications article, published online December 12, 2026, links the vesicle response to retinoic acid receptor alpha signaling and reports preservation of epithelial barrier function.",
+      "why_it_matters": "Comparing live microbes with their secreted products can help distinguish community-dependent effects from host-directed activity and guide development of cell-free microbial interventions.",
+      "caveat": "The study primarily tested prevention in a mouse infection model, not treatment of established human disease. Antibiotic depletion is not equivalent to a germ-free state, and Caco-2 monolayers cannot reproduce the full intestinal immune environment.",
+      "tags": [
+        "Gut microbiome",
+        "Extracellular vesicles",
+        "Postbiotics",
+        "Intestinal barrier"
+      ],
+      "sources": [
+        {
+          "label": "Nature Communications — original article",
+          "url": "https://doi.org/10.1038/s41467-026-80319-9"
+        }
+      ]
+    }
+  ]
+}
