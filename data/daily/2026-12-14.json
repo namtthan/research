@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-14",
+  "stories": [
+    {
+      "title": "Gut microbial metabolites alter molecular regulation in the ageing mouse brain",
+      "takeaway": "Two gut microbiome-derived metabolites can change RNA processing and chromatin accessibility in the mouse brain.",
+      "what_happened": "Chakraborty and colleagues reported in Nature Microbiology on December 14, 2026 that circulating levels of two microbial metabolites vary with ageing and neurodegeneration, and that exposure produces changes in brain RNA splicing and chromatin accessibility in mice.",
+      "why_it_matters": "The findings motivate mechanistic studies of microbial metabolites as mediators of communication between intestinal communities and distant organs.",
+      "caveat": "Molecular changes in mouse brain tissue do not establish clinical benefit or harm in humans, nor do they establish that manipulating the intestinal microbiome will reverse neurodegeneration.",
+      "tags": [
+        "Gut microbiome",
+        "Microbial metabolites",
+        "Gut-brain axis",
+        "Ageing"
+      ],
+      "sources": [
+        {
+          "label": "Nature Microbiology — original article",
+          "url": "https://doi.org/10.1038/s41564-026-02532-y"
+        }
+      ]
+    }
+  ]
+}
