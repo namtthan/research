@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-15",
+  "stories": [
+    {
+      "title": "Gut-native E. coli shows greater colonization and genomic stability in mice",
+      "takeaway": "Strain origin may influence the persistence and genetic stability of live microbial therapeutics.",
+      "what_happened": "Allaband and colleagues reported in Nature Communications on December 15, 2026 a ten-month analysis of over 3,100 E. coli genomes recovered from mouse feces. The gut-native strain established itself more effectively and showed greater genomic stability than the non-native comparator.",
+      "why_it_matters": "The study highlights the importance of longitudinal genetic monitoring and strain selection when developing live bacterial therapeutics.",
+      "caveat": "The mouse strain comparison does not establish that native strains universally outperform non-native strains in humans. The publisher has released an accepted article ahead of final editing.",
+      "tags": [
+        "Gut microbiome",
+        "Live biotherapeutics",
+        "Microbial genomics"
+      ],
+      "sources": [
+        {
+          "label": "Nature Communications — original article",
+          "url": "https://doi.org/10.1038/s41467-026-80031-8"
+        }
+      ]
+    }
+  ]
+}
