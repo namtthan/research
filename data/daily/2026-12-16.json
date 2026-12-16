@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-16",
+  "stories": [
+    {
+      "title": "Intestinal microphysiological systems compared under inflammatory and drug challenges",
+      "takeaway": "Comparing mono- and co-culture models with proteomic and functional readouts provides a framework for evaluating intestinal model performance.",
+      "what_happened": "Yadav and colleagues published a comparative characterization of intestinal microphysiological systems in Scientific Reports on December 15, 2026, examining inflammatory and pharmacological challenges.",
+      "why_it_matters": "Model selection for intestinal drug testing benefits from molecular and functional characterization rather than cell composition alone.",
+      "caveat": "Comparative in vitro characterization does not itself establish clinical predictive validity; the publisher currently provides an accepted manuscript.",
+      "tags": [
+        "Gut-on-chip",
+        "Proteomics",
+        "Model validation"
+      ],
+      "sources": [
+        {
+          "label": "Scientific Reports — original article",
+          "url": "https://doi.org/10.1038/s41598-026-83919-z"
+        }
+      ]
+    }
+  ]
+}
