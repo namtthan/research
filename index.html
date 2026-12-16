@@ -366,6 +366,46 @@
         border-radius: 6px;
         margin-bottom: 14px;
       }
+      /* Crop the displayed animation without re-encoding its frames. */
+      .fluid-figure-panel {
+        display: grid;
+        place-items: center;
+        height: 160px;
+        margin-bottom: 14px;
+        border-radius: 6px;
+        background: #fff;
+      }
+      .fluid-figure-crop,
+      .lightbox.fluid-figure-open .lightbox-image-frame {
+        position: relative;
+        overflow: hidden;
+        aspect-ratio: 626 / 463;
+        background: #fff;
+      }
+      .fluid-figure-crop {
+        width: min(100%, 216px);
+      }
+      .lightbox-image-frame {
+        display: contents;
+      }
+      .lightbox.fluid-figure-open .lightbox-image-frame {
+        display: block;
+        width: min(100%, calc(135.2vh - 108px), 626px);
+        border-radius: 8px;
+      }
+      .fluid-figure-crop .card-figure,
+      .lightbox.fluid-figure-open #lightboxImg {
+        position: absolute;
+        top: -27%;
+        left: -15.02%;
+        width: 127.796%;
+        height: auto;
+        max-width: none;
+        max-height: none;
+        margin: 0;
+        border-radius: 0;
+        box-shadow: none;
+      }
       #brief {
         padding: 96px 0 10px;
       }
@@ -1155,11 +1195,12 @@
           </div>
           <div class="card" data-focus-key="fluid-dynamics" tabindex="0" role="button" aria-haspopup="dialog">
             <div class="card-head"><h3>Fluid dynamics</h3></div>
-            <img
-              class="card-figure"
-              src="assets/focus_fluid_dynamics.gif"
-              alt="Fluid dynamics"
-            />
+            <div class="fluid-figure-panel">
+              <div class="fluid-figure-crop">
+                <img class="card-figure" src="assets/focus_fluid_dynamics_velocity.gif"
+                  alt="Animated axial velocity across a microfluidic channel cross-section" />
+              </div>
+            </div>
             <p> Finite-element and computational modeling of flow, shear stress and transport in microfluidic systems.</p>
           </div>
           <div class="card" data-focus-key="microfabrication" tabindex="0" role="button" aria-haspopup="dialog">
@@ -2047,7 +2088,7 @@
       aria-label="Enlarged image"
     >
       <button class="lightbox-close" type="button" aria-label="Close">✕</button>
-      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-image-frame"><img id="lightboxImg" src="" alt="" /></div>
     </div>
     <div
       id="focusModal"
@@ -2508,6 +2549,7 @@
           if (!img.naturalWidth) return; // image hasn't loaded / 404'd
           lightboxImg.src = img.currentSrc || img.src;
           lightboxImg.alt = img.alt || "";
+          lightbox.classList.toggle("fluid-figure-open", Boolean(img.closest(".fluid-figure-crop")));
           lightbox.hidden = false;
         }
         function close() {
