@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-17",
+  "stories": [
+    {
+      "title": "Injectable organoid–matrix constructs target early liver functional support",
+      "takeaway": "Combining human biliary organoids with extracellular matrix fibers offers a strategy for localized cell retention after liver injury.",
+      "what_happened": "Yu and colleagues published an injectable construct combining differentiated human bile-derived cholangiocyte organoids and decellularized extracellular matrix short fibers in Advanced Science on December 13, 2026.",
+      "why_it_matters": "Organoid delivery and retention are important engineering challenges for regenerative medicine.",
+      "caveat": "Experimental functional support does not establish clinical efficacy or replacement of transplantation.",
+      "tags": [
+        "Organoids",
+        "Regenerative medicine",
+        "Biomaterials"
+      ],
+      "sources": [
+        {
+          "label": "Advanced Science — original article",
+          "url": "https://doi.org/10.1002/advs.79271"
+        }
+      ]
+    }
+  ]
+}
