@@ -18,11 +18,13 @@
         } catch (e) {}
       })();
     </script>
-    <title>Research Brief — Nam Than</title>
+    <title>Organ-Chip Field Overview | Nam Than</title>
     <link rel="stylesheet" href="shared.css" />
-    <link rel="stylesheet" href="briefings.css" />
+    <meta name="description" content="An editorial overview of organ chips, organoids, and human-relevant models: the field timeline, recent developments, and what to watch." />
+    <link rel="stylesheet" href="field-overview.css?v=20261217" />
   </head>
-  <body>
+  <body class="field-edition">
+    <a class="field-skip" href="#field-main">Skip to field overview</a>
     <svg
       class="bg-pattern"
       xmlns="http://www.w3.org/2000/svg"
@@ -51,7 +53,7 @@
                 <li><a href="index.html#contact">Connect</a></li>
               </ul>
             </li>
-            <li><a href="briefings.html" class="active">Research Brief</a></li>
+            <li><a href="briefings.html" class="active" aria-current="page">Field Overview</a></li>
           </ul>
           <button id="themeToggle" class="theme-toggle" type="button">
             Light mode
@@ -77,83 +79,106 @@
           <li><a href="index.html#activities" class="mobile-sub">Activities</a></li>
           <li><a href="index.html#background" class="mobile-sub">Background</a></li>
           <li><a href="index.html#contact" class="mobile-sub">Connect</a></li>
-          <li><a href="briefings.html" class="active">Research Brief</a></li>
+          <li><a href="briefings.html" class="active" aria-current="page">Field Overview</a></li>
         </ul>
       </div>
     </nav>
-    <header class="brief-hero">
-      <div class="wrap">
-        <div class="eyebrow">Research intelligence</div>
-        <h1>Research <em>Brief</em></h1>
-        <p class="lead">
-          A compact feed of developments I care about most: bioengineering and
-          biotech, gut microbiome and intestinal disease, organ-on-chip / New
-          Approach Methods, and high-fit industry and academic opportunities.
-        </p>
-        <div class="toolbar">
-          <div class="tabs" role="tablist" aria-label="Briefing type">
-            <button
-              class="tab active"
-              data-view="daily"
-              role="tab"
-              aria-selected="true"
-            >
-              Daily Brief</button
-            ><button
-              class="tab"
-              data-view="weekly"
-              role="tab"
-              aria-selected="false"
-            >
-              Weekly Shortlist
-            </button><button
-              class="tab"
-              data-view="jobs"
-              role="tab"
-              aria-selected="false"
-            >
-              Industry Jobs
-            </button><button
-              class="tab"
-              data-view="academia"
-              role="tab"
-              aria-selected="false"
-            >
-              Academia Jobs
-            </button>
-          </div>
-          <button
-            id="filterToggle"
-            class="filter-toggle"
-            type="button"
-            aria-expanded="true"
-            aria-controls="filters"
-          >
-            Hide filters
-          </button>
-          <label class="search"
-            ><span class="sr-only">Search briefings</span
-            ><input
-              id="searchInput"
-              type="search"
-              placeholder="Search titles, topics, methods…"
-          /></label>
-          <div id="filters" class="filters" aria-label="Topic filters"></div>
+    <main id="field-main" class="wrap field-main">
+      <header class="edition" aria-labelledby="field-title">
+        <div class="edition-bar">
+          <span>Research field overview</span>
+          <time datetime="2026-12-17">December 2026 edition</time>
         </div>
+        <h1 id="field-title">The Organ-Chip Field</h1>
+        <p class="edition-deck">How organ-on-chip systems, organoids, and other human-relevant models are changing what researchers can measure and what drug developers can test.</p>
+        <div class="edition-links" aria-label="In this edition">
+          <a href="#lead-story">The big picture</a>
+          <a href="#milestones">Field milestones</a>
+          <a href="#recent">Recent developments</a>
+          <a href="#watch">What to watch</a>
+        </div>
+      </header>
+
+      <div class="front-page">
+        <article class="lead-story" id="lead-story" aria-labelledby="lead-title">
+          <p class="section-label">The big picture</p>
+          <h2 id="lead-title">The next test is whether a chip can inform a decision.</h2>
+          <p class="lead-deck">The field began by asking which pieces of human physiology could be rebuilt outside the body. Its next question is narrower and harder: can a particular model reliably answer a question that matters?</p>
+          <div class="copy-columns">
+            <p>Organoids offer a way to start from human tissue and study how its cells organize. Chips let researchers control the environment around those cells, including fluid flow and mechanical forces, and observe how that environment changes a response. They are complementary tools. An organoid does not need to be on a chip, and a chip does not need an organoid to be useful.</p>
+            <p>The strongest case for using either tool starts with the decision. A model might help flag liver injury, compare the recovery of a damaged barrier, or choose which compounds deserve follow-up. Each job calls for a different benchmark. Reproducing a marker or a tissue shape can be useful without showing that the result will transfer across donors, laboratories, or drugs.</p>
+          </div>
+          <p class="source-line"><a href="https://ncats.nih.gov/research/research-activities/tissue-chip">NCATS Tissue Chip program</a> <span>·</span> <a href="https://www.fda.gov/science-research/science-and-research-special-topics/new-approach-methodologies-nams">FDA overview of new approach methodologies</a></p>
+        </article>
+        <aside class="field-note" aria-labelledby="terms-title">
+          <p class="section-label">Reader’s guide</p>
+          <h2 id="terms-title">Three terms worth separating</h2>
+          <dl>
+            <dt>Organoid</dt><dd>A three-dimensional cell model that recreates selected features of an organ.</dd>
+            <dt>Organ-on-chip</dt><dd>An engineered culture device that recreates selected features of a tissue’s physical environment and function.</dd>
+            <dt>Context of use</dt><dd>The specific decision a tool is intended to support, and the conditions under which its results are meant to be interpreted.</dd>
+          </dl>
+        </aside>
       </div>
-    </header>
-    <main class="wrap">
-      <section id="status" class="status" hidden></section>
-      <section id="briefings" class="briefings"></section>
+
+      <section id="milestones" class="field-section" aria-labelledby="timeline-title">
+        <p class="section-label">The timeline</p>
+        <h2 id="timeline-title">From rebuilding tissue to benchmarking decisions</h2>
+        <p class="section-deck">Selected milestones, not an exhaustive history.</p>
+        <ol class="milestones">
+          <li><time datetime="2009">2009</time><div><h3>Intestinal organoids take shape</h3><p>Sato and colleagues showed that a single mouse intestinal stem cell could produce self-organizing crypt–villus structures in culture.</p><a href="https://www.nature.com/articles/nature07935">Sato et al. · Nature</a></div></li>
+          <li><time datetime="2010">2010</time><div><h3>A lung chip makes motion part of the model</h3><p>A lung-chip study showed how a moving tissue interface can reveal responses that a static culture does not capture.</p><a href="https://pubmed.ncbi.nlm.nih.gov/20576885/">Huh et al. · Science</a></div></li>
+          <li><time datetime="2012">2012</time><div><h3>Gut models add flow and motion</h3><p>An early human gut chip brought fluid flow and intestine-like motion into an epithelial culture model, making the physical environment part of the experiment.</p><a href="https://pubmed.ncbi.nlm.nih.gov/22434367/">Kim et al. · Lab on a Chip</a></div></li>
+          <li><time datetime="2019">2019</time><div><h3>Gut chips begin to host more complex communities</h3><p>A human intestine chip supported a diverse gut microbial community alongside the epithelium, expanding what researchers could study about host–microbe interactions.</p><a href="https://www.nature.com/articles/s41551-019-0397-0">Jalili-Firoozinezhad et al. · Nature Biomedical Engineering</a></div></li>
+          <li><time datetime="2022">2022</time><div><h3>A liver chip faces a drug benchmark</h3><p>One study evaluated performance across 27 small-molecule drugs. A defined test set makes it possible to ask how a model performs, not just whether it reacts.</p><a href="https://www.nature.com/articles/s43856-022-00209-1">Ewart et al. · Communications Medicine</a></div></li>
+          <li><time datetime="2024">2024</time><div><h3>A liver-chip candidate enters FDA review</h3><p>FDA accepted a letter of intent into its ISTAND pilot for a tool intended to assess drug-induced liver injury. Acceptance into the program was not qualification.</p><a href="https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-istand-pilot-program-accepts-submission-first-organ-chip-technology-designed-predict-human-drug">FDA · ISTAND pilot notice</a></div></li>
+          <li><time datetime="2025">2025</time><div><h3>FDA publishes a roadmap for non-animal evidence</h3><p>The roadmap laid out steps to advance scientifically validated alternatives in preclinical safety, including organ chips and computational models.</p><a href="https://www.fda.gov/news-events/press-announcements/fda-announces-plan-phase-out-animal-testing-requirement-monoclonal-antibodies-and-other-drugs">FDA · Roadmap announcement</a></div></li>
+          <li><time datetime="2026">2026</time><div><h3>FDA clarifies nonclinical testing language</h3><p>A September direct final rule updates terminology in certain drug regulations. It does not qualify a specific model or make an organ chip a universal substitute for animal data.</p><a href="https://www.govinfo.gov/content/pkg/FR-2026-09-22/html/2026-19350.htm">Federal Register · Nonclinical Testing Terminology</a></div></li>
+        </ol>
+      </section>
+
+      <section id="recent" class="field-section" aria-labelledby="recent-title">
+        <p class="section-label">Recent developments</p>
+        <h2 id="recent-title">Where the field is moving</h2>
+        <div class="field-desks">
+          <article>
+            <p class="desk-label">01 / Device design</p>
+            <h3>More compartments bring better questions</h3>
+            <p>Recent gut models are moving beyond a single layer of epithelium. One December study combined epithelial, stromal, and endothelial compartments. Another paper brought organoids from three mouse gut regions into separate chambers on one shared circuit.</p>
+            <p><strong>What’s still open:</strong> A more realistic layout does not by itself demonstrate a functional blood vessel or show that each chamber gets the same exposure.</p>
+            <p class="source-line"><a href="https://pubmed.ncbi.nlm.nih.gov/43131538/">Bianchi et al.</a> <span>·</span> <a href="https://www.sciencedirect.com/science/article/pii/S2590006426011695">Dong et al. (Feb. 2027 issue)</a></p>
+          </article>
+          <article>
+            <p class="desk-label">02 / Disease models</p>
+            <h3>Tissue maps become tests of function</h3>
+            <p>A 2026 Crohn’s study mapped distinct stromal states in inflamed and fibrotic tissue. The team then used a chip assay to test how changing the signals released by inflammatory fibroblasts affected immune-cell movement.</p>
+            <p><strong>What’s still open:</strong> An effect in the chip assay does not establish fibrosis reversal or patient benefit.</p>
+            <p class="source-line"><a href="https://www.nature.com/articles/s41590-026-02617-0">Koplev et al. · Nature Immunology</a></p>
+          </article>
+          <article>
+            <p class="desk-label">03 / Translation</p>
+            <h3>Qualification gets more specific</h3>
+            <p>FDA’s database provides examples of how alternative methods have been used. December’s NIH and C-Path meeting put qualification questions on the agenda by organ system and disease model.</p>
+            <p><strong>What’s still open:</strong> A regulatory example or workshop is not a blanket endorsement. The evidence still has to fit the proposed use.</p>
+            <p class="source-line"><a href="https://www.fda.gov/drugs/science-and-research-drugs/cder-streamlined-nonclinical-studies-and-acceptable-new-approach-methodologies-nams">FDA use-case resources</a> <span>·</span> <a href="https://c-path.org/nih-ncats-c-path-joint-meeting/">NIH / C-Path meeting</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="watch" class="field-section field-watch" aria-labelledby="watch-title">
+        <p class="section-label">What to watch</p>
+        <h2 id="watch-title">Three signals that would change the picture</h2>
+        <ul>
+          <li><strong>Reproducibility:</strong> Independent labs obtain comparable results using the same reference compounds and endpoints.</li>
+          <li><strong>Functional recovery:</strong> A model shows that tissue function improves and stays improved, beyond a change in gene expression at one time point.</li>
+          <li><strong>Adoption:</strong> Developers or regulators identify a specific decision that changed because a model provided better evidence.</li>
+        </ul>
+        <p class="edition-note">An editorial overview based on published studies and public agency sources. Milestones explain what changed; open questions mark what the evidence has not yet shown.</p>
+      </section>
     </main>
-    <footer class="wrap footer">
-      <span>© 2026 Nam Than.</span><a href="index.html">← Back to portfolio</a>
+    <footer class="wrap field-footer">
+      <span>© 2026 Nam Than</span><a href="index.html">Back to portfolio</a>
     </footer>
-    <script src="job-history.js"></script>
-    <script src="weekly-history.js"></script>
-    <script src="sharded-data.js"></script>
-    <script src="filters.js"></script>
-    <script src="app.js"></script>
     <script src="theme.js"></script>
   </body>
 </html>

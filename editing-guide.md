@@ -8,9 +8,9 @@ Your site has 5 files that matter:
 | ------------------------------------- | ----------------------------------------------------------------------------------- |
 | `shared.css`                          | Colors, fonts, page width, nav bar — used by _both_ pages                           |
 | `index.html`                          | Your homepage content + homepage-only styling                                       |
-| `briefings.html`                      | The research brief page's content (barely any content — it's mostly rendered by JS) |
-| `briefings.css`                       | Styling specific to the brief page (cards, tabs, search box)                        |
-| `data/daily.json`, `data/weekly.json` | The actual brief stories — edited as data, not HTML                                 |
+| `briefings.html`                      | The public field overview: editorial text, timeline, and sources |
+| `briefings.css`                       | Legacy feed styling; the field overview uses `field-overview.css`                        |
+| `data/daily.json`, `data/weekly.json` | Preserved historical data feeds, not rendered on the field overview                                 |
 
 ---
 
